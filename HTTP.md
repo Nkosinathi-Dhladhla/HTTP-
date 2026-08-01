@@ -52,6 +52,4 @@ Fragment: reference to a location on the requested page, typically used for long
 500 - Internal service error: Server encounted an error with the request and can't handle it properly 
 503 - Service unavailable: Server cannot handle the request, its either overloaded or down for maintenance. 
 
-## Headers 
-- Headers are additional bits of
 
